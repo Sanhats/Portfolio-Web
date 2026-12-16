@@ -7,7 +7,7 @@ const Skills = () => {
   const skillGroups = [
     { label: 'Frontend', items: ['React', 'Vue.js', 'Next.js', 'TypeScript', 'Tailwind CSS'] },
     { label: 'Backend & datos', items: ['Node.js', 'Python', 'MongoDB', 'MySQL', 'Firebase'] },
-    { label: 'Integraciones', items: ['OpenAI', 'Mercado Pago', 'AFIP', 'Google Maps API'] },
+    { label: 'Integraciones', items: ['OpenAI', 'Mercado Pago', 'ARCA', 'Google Maps API'] },
     { label: 'Workflow', items: ['Git', 'GitHub', 'Jira', 'Trello'] },
   ];
 

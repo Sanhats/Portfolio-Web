@@ -11,7 +11,7 @@
     "name": "Tomas Sanchez",
     "title": "Desarrollador Full Stack",
     "headline": "Desarrollo productos web que convierten ideas en resultados.",
-    "description": "Desarrollador Full Stack especializado en construir interfaces claras, APIs confiables y herramientas que los equipos pueden usar de verdad.",
+    "description": "Programador Full Stack especializado en construir interfaces claras, APIs confiables y herramientas que los equipos pueden usar de verdad.",
     "cta": "Hablemos"
   },
   "about": {
@@ -36,14 +36,14 @@
         "period": "Julio 2025 — Enero 2026",
         "bullets": [
           "Desarrollé un sistema de gestión de stock y ventas con integración de inteligencia artificial.",
-          "Integré AFIP, Mercado Pago y OpenAI; optimicé MongoDB y reportes para agilizar las operaciones."
+          "Integré ARCA, Mercado Pago y OpenAI; optimicé MongoDB y reportes para agilizar las operaciones."
         ]
       },
       "rappidtech": {
         "position": "Desarrollador Full Stack",
         "period": "Octubre 2025 — Abril 2026",
         "bullets": [
-          "Desarrollé aplicaciones web y móviles con Next.js y TypeScript para múltiples clientes.",
+          "Desarrollé aplicaciones web con Next.js, node.js y TypeScript para múltiples clientes.",
           "Trabajé con equipos ágiles y optimicé el rendimiento con lazy loading, code splitting y optimización de imágenes."
         ]
       }

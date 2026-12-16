@@ -3,7 +3,7 @@ export const experience = [
     id: 1,
     key: "adminiad",
     company: "Adminiad",
-    technologies: ["Vue.js", "TypeScript", "Tailwind CSS", "MongoDB", "APIs (AFIP, Mercado Pago, OpenAI)"],
+    technologies: ["Vue.js", "TypeScript", "Tailwind CSS", "MongoDB", "APIs (ARCA, Mercado Pago, OpenAI)"],
     url: "https://adminiad.com/",
     location: "Remoto"
   },

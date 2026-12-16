@@ -17,7 +17,7 @@ const Home = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <p className='site-accent mb-5 text-sm font-semibold uppercase tracking-[0.2em]'>{t('home.greeting')} · Argentina</p>
+          <p className='site-accent mb-5 text-sm font-semibold uppercase tracking-[0.2em]'>{t('home.greeting')} </p>
           <h1 className='text-5xl sm:text-7xl font-bold site-ink tracking-tight max-w-[850px]'>{t('home.headline')}</h1>
           <p className='site-muted text-xl sm:text-2xl mt-5 max-w-[680px] leading-relaxed'>
             {t('home.description')}
